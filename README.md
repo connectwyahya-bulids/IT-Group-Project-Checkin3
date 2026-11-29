@@ -1,1 +1,2 @@
-# IT-Project-FoodWiseU
+# IT-Project-RideShareBuddy
+
